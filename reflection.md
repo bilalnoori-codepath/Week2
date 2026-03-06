@@ -4,26 +4,36 @@ Answer each question in 3 to 5 sentences. Be specific and honest about what actu
 
 ## 1. What was broken when you started?
 
-- What did the game look like the first time you ran it?
-- List at least two concrete bugs you noticed at the start  
-  (for example: "the secret number kept changing" or "the hints were backwards").
+Bug 1:
+- Expected: Guesses to be between 0 and 100
+- Actual: It took negative numbers as guesses and still said go lower
+
+Bug 2:
+- Expected: Seven Guesses
+- Actual: Ran out of guesses after 6 even tho it showed one left
+
+Bug 3:
+- Expected: To be allowed to play a new game after pressing the new game button
+- Actual: The "new game" button does not fully reset the state of the game, it reset guesses but it still says game over
+
+
 
 ---
 
 ## 2. How did you use AI as a teammate?
 
-- Which AI tools did you use on this project (for example: ChatGPT, Gemini, Copilot)?
-- Give one example of an AI suggestion that was correct (including what the AI suggested and how you verified the result).
-- Give one example of an AI suggestion that was incorrect or misleading (including what the AI suggested and how you verified the result).
+- I used claude code for this project
+- It suggested that the hint messages where inverted. I checked it by playing the game and doing the opposite of what the hint message saud. If it said go lower I would go higher and if it said go higher I went lower.
+- Surprisingly there was not a single wrong suggestion recieved from claude.
 
 ---
 
 ## 3. Debugging and testing your fixes
 
-- How did you decide whether a bug was really fixed?
+- How did you decide whether a bug was really fixed? By replicating the actions that it took to get the bug and also trying different ways to get the same bug.
 - Describe at least one test you ran (manual or using pytest)  
-  and what it showed you about your code.
-- Did AI help you design or understand any tests? How?
+  and what it showed you about your code.    I ran a few manual tests, one being that the right hint message was being recieved, it showed me that the original hint messages were inverted.
+- Did AI help you design or understand any tests? Yes, it helped me design test, I provided what I would like to test and what the actual outcome should be and it wrote code that tested the functions in different ways.
 
 ---
 
